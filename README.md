@@ -2,7 +2,7 @@
 
 Photos of Shreyansh Jain, from Raipur, India, an IIT Bombay alumnus who writes on AI, workspaces and business governance.
 
-More about Shreyansh Jain: [Medium](https://medium.com/@shreyanshjain21) · [GitHub](https://github.com/shreyanshjain21) · [Blogger photo posts](https://shreyanshjain21.blogspot.com) · [WordPress.com photo posts](https://shreyanshjainraipur.wordpress.com)
+More about Shreyansh Jain: [Medium](https://medium.com/@shreyanshjain21) · [GitHub](https://github.com/shreyanshjain21) · [Blogger photo posts](https://shreyanshjain21.blogspot.com) · [WordPress.com photo posts](https://shreyanshjainraipur.wordpress.com) · [Shreyansh Jain](https://www.linkedin.com/in/shreyanshjain21/)
 
 
 ![Shreyansh Jain overlooking the Danube and the Hungarian Parliament in Budapest. Old cities show how long good public design lasts](photos/shreyansh-jain-01.jpg)
